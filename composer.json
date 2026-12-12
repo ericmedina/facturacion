@@ -13,7 +13,7 @@
     "prefer-stable": true,
     "require": {
         "php": ">=7",
-        "nesbot/carbon": "^2.34",
+        "nesbot/carbon": "^3.15",
         "ext-soap": "*"
     },
     "autoload": {
